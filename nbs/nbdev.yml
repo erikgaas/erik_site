@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "erik_site"
+  site-url: "https://erikgaas.github.io/erik_site"
+  description: "Personal blog powered by solveit + nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/erikgaas/erik_site"
