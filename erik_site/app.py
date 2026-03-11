@@ -11,7 +11,7 @@ import json, yaml, re, mistletoe
 from pathlib import Path
 
 # %% ../nbs/00_app.ipynb #e969b0a3
-POSTS_PATH = Path.home()/'repos/erik_site/nbs/posts'
+POSTS_PATH = Path('/app/data/erik_site/nbs/posts')
 
 def clean_content(src):
     src = src.split('<!-- SOLVEIT_SEPARATOR')[0]

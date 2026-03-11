@@ -8,5 +8,4 @@ d = { 'settings': { 'branch': 'main',
   'syms': { 'erik_site.app': { 'erik_site.app.clean_content': ('app.html#clean_content', 'erik_site/app.py'),
                                'erik_site.app.get': ('app.html#get', 'erik_site/app.py'),
                                'erik_site.app.get_posts': ('app.html#get_posts', 'erik_site/app.py'),
-                               'erik_site.app.parse_post': ('app.html#parse_post', 'erik_site/app.py')},
-            'erik_site.core': {'erik_site.core.foo': ('core.html#foo', 'erik_site/core.py')}}}
+                               'erik_site.app.parse_post': ('app.html#parse_post', 'erik_site/app.py')}}}
